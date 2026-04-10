@@ -33,21 +33,3 @@ Projeto que demonstra domínio em backend Python, integração de APIs externas,
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ---
-
-### 🚀 Quick Start
-
-#### Com Docker (recomendado – ambiente completo)
-
-```bash
-# 1. Clone o repositório
-git clone https://github.com/RafaelLacerda15/sistema-orcamentos-flask.git
-cd sistema-orcamentos-flask
-
-# 2. Configure as variáveis de ambiente
-cp .env.example .env
-
-# 3. Inicie todos os serviços
-docker-compose up -d
-
-# 4. Acesse a aplicação
-# → http://localhost
