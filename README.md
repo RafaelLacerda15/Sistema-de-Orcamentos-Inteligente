@@ -1,4 +1,4 @@
-# 💰 Sistema de Orçamentos Inteligente – Flask + Evolution API
+# 💰 Sistema de Orçamentos Inteligente – Flask + Evolution API (Ello's Brand)
 
 **Micro SaaS completo para geração, gerenciamento e envio automatizado de orçamentos** via WhatsApp.  
 
